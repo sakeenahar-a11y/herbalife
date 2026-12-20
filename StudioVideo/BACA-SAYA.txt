@@ -1,0 +1,34 @@
+STUDIO VIDEO (percuma dengan Claude Pro)
+
+0. Kali pertama: install Python (percuma). Windows: python.org/downloads > Download Python > buka fail > TANDA kotak "Add python.exe to PATH" > Install Now. Mac: buka Terminal, taip python3 --version (kalau tiada, install dari python.org/downloads).
+0b. Simpan folder StudioVideo ini dalam folder khas di laptop yang ada ruang 10 GB+, contoh C:\Studio. JANGAN dalam folder cloud (OneDrive, Google Drive, iCloud). Di Windows, Desktop dan Documents selalunya ikut OneDrive.
+1. Buka aplikasi Claude (desktop) > tab "Code" > pilih folder StudioVideo ini.
+2. Bila Claude tanya sama ada percaya (trust) folder ini, pilih Yes. Kemudian taip: setup studio
+3. Letak video mentah dalam folder "masuk". Letak B-roll dalam "broll" (namakan ikut perkataan yang anda sebut, contoh: nasi-lemak.mp4, shake.jpg).
+   Tiada B-roll? Taip: cari B-roll untuk ayam dan telur. Claude ambil klip percuma dari Mixkit (tak perlu daftar, tak perlu key).
+4. Taip: edit video saya
+   Claude akan potong jeda, tukar shot jauh/dekat muka, letak caption, tajuk hook, B-roll, muzik, dan simpan dalam "siap" (9:16 dan 4:5).
+   Video melintang (landscape) pun boleh: caption turun sendiri ke bawah dagu.
+5. Nak belajar dari video orang lain? Taip: tengok video ni <link TikTok / Instagram / YouTube>
+   Claude kaji hook, struktur dan cara edit, kemudian tanya cerita ANDA untuk buat versi anda sendiri.
+
+AI ialah alat. Cerita, muka dan suara mesti anda punya.
+PENTING: Kalau skrip, storyboard dan CTA lemah, edit macam mana pun video takkan menjadi.
+
+---
+STUDIO VIDEO (free with Claude Pro)
+
+0. First time: install Python (free). Windows: python.org/downloads > Download Python > open the file > TICK "Add python.exe to PATH" > Install Now. Mac: open Terminal and type python3 --version (if missing, install from python.org/downloads).
+0b. Keep this StudioVideo folder in your own folder on the laptop with 10 GB+ free, e.g. C:\Studio. NOT in a cloud folder (OneDrive, Google Drive, iCloud). On Windows, Desktop and Documents are often synced to OneDrive.
+1. Open the Claude desktop app > "Code" tab > choose this StudioVideo folder.
+2. When Claude asks whether to trust this folder, choose Yes. Then type: setup studio
+3. Put raw videos in "masuk". Put B-roll in "broll" (name each file after a word you say, e.g. nasi-lemak.mp4, shake.jpg).
+   No B-roll? Type: find B-roll for chicken and eggs. Claude gets free clips from Mixkit (no sign-up, no key).
+4. Type: edit my video
+   Claude cuts pauses, switches wide/close shots, adds captions, a hook title, B-roll and music, and saves to "siap" (9:16 and 4:5).
+   Landscape videos work too: the captions move down under the chin by themselves.
+5. Want to learn from someone else's video? Type: study this video <TikTok / Instagram / YouTube link>
+   Claude breaks down the hook, structure and editing, then asks for YOUR story to make your own version.
+
+AI is a tool. The story, face and voice must be yours.
+IMPORTANT: If the script, storyboard and CTA are weak, no amount of editing will save the video.
